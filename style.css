@@ -707,7 +707,7 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .method { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-top: 12px; }
   .hero h1 { max-width: 16ch; }
-  .evidence { width: min(78%, 290px); margin-top: 8px; }
+  .evidence { width: min(74%, 270px); margin-top: 8px; }
   .tag { left: -22px; }
   .screens { max-width: 420px; }
 }
