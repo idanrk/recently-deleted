@@ -256,6 +256,15 @@ p { margin: 0 0 1em; text-wrap: pretty; }
   .button:hover { background: #fffaf0; }
 }
 .button svg { width: 16px; height: 16px; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.button.ghost {
+  background: transparent;
+  color: var(--chalk);
+  box-shadow: 0 0 0 1px var(--hairline) inset;
+}
+@media (hover: hover) and (pointer: fine) {
+  .button.ghost:hover { background: rgba(237, 230, 216, 0.08); }
+}
 
 /* The phone on the desk, lit by its own screen, with its evidence tag. */
 .evidence {
